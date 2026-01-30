@@ -33,6 +33,8 @@ st.markdown("""
 .stSidebar {
     background: rgba(255, 255, 255, 0.7);
 }
+footer {visibility: hidden;}
+footer:after {content:''; visibility: visible; display: block;}
 </style>
 """, unsafe_allow_html=True)
 
@@ -317,6 +319,4 @@ with tab4:
         else:
             st.warning("⚠️ Please enter some text to analyze!")
 
-# Footer
-st.markdown("---")
-st.caption("Made with ❤️ by **Imtiaz Hussain** ")
+

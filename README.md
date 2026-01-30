@@ -94,11 +94,3 @@ The app will open in your default web browser at `http://localhost:8501`
 🌐 **Translator** - Translate to 10+ languages with voice
 📊 **Text Analysis** - Detailed statistics and word frequency
 🎯 **Smart Detection** - Automatically detects words vs sentences
-
-## Author
-
-**Made by Imtiaz Hussain** 👨💻
-
----
-
-© 2024 Imtiaz Hussain | Advanced Dictionary App with 20+ Voices
